@@ -1,0 +1,11 @@
+# API 키
+.env
+
+# 원천·가공 데이터 (ValueSearch 재배포 제한, 용량 큼)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
