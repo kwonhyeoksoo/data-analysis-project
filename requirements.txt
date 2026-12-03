@@ -4,3 +4,7 @@ python-dotenv
 openpyxl
 matplotlib
 scipy
+scikit-learn
+xgboost
+shap
+statsmodels

@@ -1,0 +1,13 @@
+﻿문제,변수,모델,선택한 설정,내부검증 PR-AUC
+A. 다음 해 신규 진입,ICR 포함,로지스틱 회귀,{'C': 0.05},0.803
+A. 다음 해 신규 진입,ICR 포함,랜덤포레스트,{'min_samples_leaf': 60},0.783
+A. 다음 해 신규 진입,ICR 포함,XGBoost,"{'max_depth': 2, 'min_child_weight': 5}",0.813
+A. 다음 해 신규 진입,ICR 제외,로지스틱 회귀,{'C': 5.0},0.37
+A. 다음 해 신규 진입,ICR 제외,랜덤포레스트,{'min_samples_leaf': 10},0.496
+A. 다음 해 신규 진입,ICR 제외,XGBoost,"{'max_depth': 4, 'min_child_weight': 5}",0.611
+B. 3년 뒤 진입 조기경보,ICR 포함,로지스틱 회귀,{'C': 0.05},0.198
+B. 3년 뒤 진입 조기경보,ICR 포함,랜덤포레스트,{'min_samples_leaf': 10},0.211
+B. 3년 뒤 진입 조기경보,ICR 포함,XGBoost,"{'max_depth': 2, 'min_child_weight': 20}",0.198
+B. 3년 뒤 진입 조기경보,ICR 제외,로지스틱 회귀,{'C': 0.05},0.195
+B. 3년 뒤 진입 조기경보,ICR 제외,랜덤포레스트,{'min_samples_leaf': 30},0.21
+B. 3년 뒤 진입 조기경보,ICR 제외,XGBoost,"{'max_depth': 2, 'min_child_weight': 20}",0.185
